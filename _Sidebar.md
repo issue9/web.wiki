@@ -1,1 +1,1 @@
-sidebar
+© 2018 by caixw
